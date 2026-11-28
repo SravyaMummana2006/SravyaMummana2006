@@ -196,7 +196,7 @@ I welcome scholarly dialogues, engineering inquiries, and collaborative research
 
 | &sect; GitHub Archive | &sect; Professional Inquiries | &sect; Interactive Portfolio |
 | :---: | :---: | :---: |
-| [**github.com/SravyaMummana2006**](https://github.com/SravyaMummana2006) | [**linkedin.com/in/sravya-mummana**](https://www.linkedin.com/in/sravya-mummana/) | [**sravyamummana2006.github.io**](https://sravyamummana2006.github.io/SravyaMummana2006/) |
+| [**github.com/SravyaMummana2006**](https://github.com/SravyaMummana2006) | [**linkedin.com/in/sravya-mummana**](https://www.linkedin.com/in/sravya-mummana-15974439a?utm_source=share_via&utm_content=profile&utm_medium=member_android) | [**sravyamummana2006.github.io**](https://sravyamummana2006.github.io/SravyaMummana2006/) |
 
 </div>
 
