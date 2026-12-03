@@ -40,7 +40,7 @@
 
 > *&ldquo;To study nature is to study structure; to build software is to cultivate order from pure abstraction.&rdquo;*
 
-Greetings! I am **Sravya Mummana**, a Computer Science and Engineering undergraduate, artificial intelligence researcher, and systems craftswoman. 
+Greetings!😇 I am **Sravya Mummana**, a Computer Science and Engineering undergraduate, artificial intelligence researcher, and systems craftswoman. 
 
 My work is guided by a central conviction: **software should be mathematically sound, empirically verifiable, and engineered with the patience of classical craftsmanship**. Rather than treating machine learning as an opaque black box or modern systems as disposable layers of bloat, I delve beneath the surface to explore foundational principles:
 
