@@ -38,7 +38,7 @@
 
 ## Folio I &mdash; Scholarly Pursuits &amp; Inquiries
 
-> *&ldquo; To study nature is to study structure; to build software is to cultivate order from pure abstraction.&rdquo;*
+> *&ldquo;To study nature is to study structure; to build software is to cultivate order from pure abstraction.&rdquo;*
 
 Greetings! I am **Sravya Mummana**, a Computer Science and Engineering undergraduate, artificial intelligence researcher, and systems craftswoman. 
 
