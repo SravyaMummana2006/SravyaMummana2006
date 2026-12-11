@@ -153,13 +153,6 @@ An orderly index of languages, libraries, and tools cultivated across my researc
 
 <br />
 
-## Folio IV &mdash; Scientific Societies &amp; Open Source
-
-I hold a firm commitment to the open-source commonwealth, actively participating in scientific computing and cybersecurity initiatives:
-
-* 🌿 **[DIPY (Diffusion Imaging in Python)](https://github.com/dipy/dipy)** &mdash; Contributing to 3D/4D computational neuroimaging algorithms and scientific Python workflows.
-* 🌿 **[OWASP / OpenCRE](https://github.com/OWASP/OpenCRE)** &mdash; Participating in cybersecurity standard harmonizations, requirements engineering, and verification schemas.
-* 🌿 **[OWASP Nettacker](https://github.com/OWASP/Nettacker)** &mdash; Community vulnerability assessment and network penetration testing suites.
 
 <div align="center">
   <img src="assets/rose-divider.svg" width="100%" alt="Botanical Rose Divider" />
