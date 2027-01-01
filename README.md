@@ -44,11 +44,8 @@ Greetings! I am **Sravya Mummana**, a Computer Science and Engineering undergrad
 
 My work is guided by a central conviction: **software should be mathematically sound, empirically verifiable, and engineered with the patience of classical craftsmanship**. Rather than treating machine learning as an opaque black box or modern systems as disposable layers of bloat, I delve beneath the surface to explore foundational principles:
 
-* **Biometric Media Forensics &amp; rPPG**: Uncovering imperceptible subcutaneous blood volume pulse waveforms (photoplethysmography) and micro-saccadic eye mechanics to authenticate human presence and detect synthetic generation without identity leakage.
-* **Zero-Crate, High-Throughput Concurrency**: Designing memory-compact, lock-free parallel pipelines in Rust and modern Java that process millions of records with mechanical sympathy and deterministic memory boundaries.
-* **Verifiable Cryptographic Architectures**: Architecting distributed systems fortified with salted Argon2id derivation, ed25519 asymmetric signatures, and verifiable mathematical audit trails.
 
-When away from the terminal, I enjoy classical chess strategy, listening to romantic lo-fi compositions, and studying antique botanical plates.
+When away from the terminal, I enjoy classical chess strategy, listening to romantic lo-fi compositions, and gardening.
 
 <div align="center">
   <img src="assets/rose-divider-bud.svg" width="100%" alt="Botanical Rosebud Divider" />
